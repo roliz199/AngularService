@@ -1,0 +1,31 @@
+<div class="login-container">
+
+  <div class="card">
+
+    <h2>Product Services</h2>
+
+    <div>
+      <label>Usuario</label>
+
+      <input
+        type="text"
+        [(ngModel)]="usuario"
+        placeholder="Ingrese usuario">
+    </div>
+
+    <div>
+      <label>Contraseña</label>
+
+      <input
+        type="password"
+        [(ngModel)]="password"
+        placeholder="Ingrese contraseña">
+    </div>
+
+    <button (click)="login()">
+      Ingresar
+    </button>
+
+  </div>
+
+</div>

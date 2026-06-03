@@ -1,0 +1,43 @@
+<form [formGroup]="formulario">
+
+  <input
+    type="text"
+    placeholder="Clave"
+    formControlName="clave"
+  >
+
+  <input
+    type="text"
+    placeholder="Nombre"
+    formControlName="nombre"
+  >
+
+  <input
+    type="number"
+    placeholder="Precio"
+    formControlName="precio"
+  >
+
+  <input
+    type="text"
+    placeholder="Vigencia"
+    formControlName="vigencia"
+  >
+
+  <input
+    type="number"
+    placeholder="Stock"
+    formControlName="stock"
+  >
+
+  <input
+    type="text"
+    placeholder="Usuario"
+    formControlName="usuario"
+  >
+
+  <button type="button" (click)="enviar()">
+    Guardar
+  </button>
+
+</form>

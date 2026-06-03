@@ -1,0 +1,44 @@
+<h2>Dashboard Productos</h2>
+<p>Total: {{ productos.length }}</p>
+<input [(ngModel)]="filtro" placeholder="Buscar">
+
+
+
+<table border="1">
+
+  <thead>
+<th style="width: 100px;">Numero</th>    
+<th style="width: 120px;">Clave</th>
+<th style="width: 350px;">Nombre</th>
+<th style="width: 100px;">Precio</th>
+<th style="width: 80px;">Vigencia</th>
+<th style="width: 80px;">Stock</th>
+  </thead>
+
+  <tbody>    
+    <tr *ngFor="let producto of productosFiltrados; let i = index">
+      <td>{{ i+1 }}</td>
+      <td >{{ producto.claveProducto }}</td>
+      <td>{{ producto.nombreProducto }}</td>      
+      <td>{{ producto.precio }}</td>
+      <td>{{ producto.indicadorVigencia }}</td>            
+      <td>{{ producto.stock }}</td>
+
+      <td>
+        <button (click)="editar(producto)">
+          Editar
+        </button>
+      </td>
+
+    </tr>
+
+  </tbody>
+
+</table>
+
+<hr>
+
+<app-producto-form
+  [productoEditar]="productoSeleccionado"
+  (guardar)="guardar($event)">
+</app-producto-form>
